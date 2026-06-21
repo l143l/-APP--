@@ -1,0 +1,261 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:2:1-52:12
+MERGED from [com.android.support:design:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\design-28.0.0.aar\d1a7e23aeafd7c0cbab7056fa0ac4809\AndroidManifest.xml:17:1-24:12
+MERGED from [com.android.support:appcompat-v7:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\appcompat-v7-28.0.0.aar\f181aa6a0db45172dd4c23aff53ccab3\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\constraint-layout-1.1.3.aar\b00ac967655536e085177de6b32194c6\AndroidManifest.xml:2:1-11:12
+MERGED from [com.android.support:recyclerview-v7:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\recyclerview-v7-28.0.0.aar\4d5ad222e8b4ad49223c86689e6ddc88\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:cardview-v7:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\cardview-v7-28.0.0.aar\6d8eb633622cf921dda226cf451cdcaa\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-v4:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-v4-28.0.0.aar\732c91864202d6027a44a71a2a7a8357\AndroidManifest.xml:17:1-22:12
+MERGED from [de.hdodenhof:circleimageview:3.1.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\circleimageview-3.1.0.aar\1eceb59629aee0f14af00abdbe4a8796\AndroidManifest.xml:2:1-11:12
+MERGED from [com.android.support:support-fragment:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-fragment-28.0.0.aar\cad93196877bee8b08d516bedd387684\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:animated-vector-drawable:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\animated-vector-drawable-28.0.0.aar\3854b6db296baba5603a83c4f9380bd8\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-core-ui:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-core-ui-28.0.0.aar\89a4182a6e7e62fbccc4a4c98fdadf08\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-core-utils:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-core-utils-28.0.0.aar\0dd09bcc7930eaca4551efd9f35807c5\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-vector-drawable:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-vector-drawable-28.0.0.aar\1125752d842cd305b4e14362f90298fa\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:transition:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\transition-28.0.0.aar\004b5a5aa2a780f09a90583dca7661b2\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-media-compat:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-media-compat-28.0.0.aar\e812e727e4bc3bfe81103e46a8240150\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:loader:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\loader-28.0.0.aar\8a80342ce7ee27304718227464b1d012\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:viewpager:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\viewpager-28.0.0.aar\ed79397f4734e3a15072044a0ce8604e\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:coordinatorlayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\coordinatorlayout-28.0.0.aar\ac012ce66888a6def12d60368b0994c5\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:drawerlayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\drawerlayout-28.0.0.aar\c3f2c51fabdca98376fa93b250a7a04f\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:slidingpanelayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\slidingpanelayout-28.0.0.aar\c55e18c39a1bc8122040f8e2ce12e6de\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:customview:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\customview-28.0.0.aar\a9f8bb3d33ab780aad3f18cbafbbbec1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:swiperefreshlayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\swiperefreshlayout-28.0.0.aar\e70d7c174866a7a3e90cdcfb09f8bdb5\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:asynclayoutinflater:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\asynclayoutinflater-28.0.0.aar\e2dbe82d3bf8c9512d0b385d66836ad8\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-compat:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-compat-28.0.0.aar\52cb1430e91dd0f72e91fc7748bdc4fc\AndroidManifest.xml:17:1-24:12
+MERGED from [com.android.support:versionedparcelable:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\versionedparcelable-28.0.0.aar\eaa97d8fa425d5d5a75cc9ff357ebf02\AndroidManifest.xml:17:1-25:12
+MERGED from [com.android.support:cursoradapter:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\cursoradapter-28.0.0.aar\c19354063d350fa6a7ea6b3f9d64b1ba\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:runtime:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\runtime-1.1.1.aar\dd48a7773cece149dc0808e95ccf4f0f\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:documentfile:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\documentfile-28.0.0.aar\ecb557618b8e80c7fbe339f98def6f17\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:localbroadcastmanager:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\localbroadcastmanager-28.0.0.aar\4e4f12bcfb6c37b0a3db156fc1700101\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:print:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\print-28.0.0.aar\e98e9e8c405dfcf6f46288fb1727d376\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:viewmodel:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\viewmodel-1.1.1.aar\c39abdd7321ea1346349f7d2af2053b1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:interpolator:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\interpolator-28.0.0.aar\efbd8167a5dc98245a2f58edaa065007\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:livedata:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\livedata-1.1.1.aar\54220ad8e795aec3d9bf35c7998836d2\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:livedata-core:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\livedata-core-1.1.1.aar\380eb45cd295db6da1abb28263aed271\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.core:runtime:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\runtime-1.1.1.aar\07ad91e660325afb989f6569aab26a4c\AndroidManifest.xml:17:1-22:12
+INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:2:1-52:12
+INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:2:1-52:12
+	package
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:3:5-38
+		INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:2:1-52:12
+		INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:2:1-52:12
+		INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:2:11-69
+uses-feature#android.hardware.camera
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:5:5-7:35
+	android:required
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:7:9-32
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:6:9-47
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:9:5-81
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:9:22-78
+uses-permission#android.permission.CAMERA
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:10:5-65
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:10:22-62
+uses-permission#com.miui.whetstone.permission.ACCESS_PROVIDER
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:11:5-85
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:11:22-82
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:12:5-80
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:12:22-77
+uses-feature#android.hardware.camera.autofocus
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:14:5-70
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:14:19-67
+application
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:16:5-50:19
+MERGED from [com.android.support:design:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\design-28.0.0.aar\d1a7e23aeafd7c0cbab7056fa0ac4809\AndroidManifest.xml:22:5-20
+MERGED from [com.android.support:design:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\design-28.0.0.aar\d1a7e23aeafd7c0cbab7056fa0ac4809\AndroidManifest.xml:22:5-20
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\constraint-layout-1.1.3.aar\b00ac967655536e085177de6b32194c6\AndroidManifest.xml:9:5-20
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\constraint-layout-1.1.3.aar\b00ac967655536e085177de6b32194c6\AndroidManifest.xml:9:5-20
+MERGED from [de.hdodenhof:circleimageview:3.1.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\circleimageview-3.1.0.aar\1eceb59629aee0f14af00abdbe4a8796\AndroidManifest.xml:9:5-20
+MERGED from [de.hdodenhof:circleimageview:3.1.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\circleimageview-3.1.0.aar\1eceb59629aee0f14af00abdbe4a8796\AndroidManifest.xml:9:5-20
+MERGED from [com.android.support:support-compat:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-compat-28.0.0.aar\52cb1430e91dd0f72e91fc7748bdc4fc\AndroidManifest.xml:22:5-94
+MERGED from [com.android.support:support-compat:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-compat-28.0.0.aar\52cb1430e91dd0f72e91fc7748bdc4fc\AndroidManifest.xml:22:5-94
+MERGED from [com.android.support:versionedparcelable:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\versionedparcelable-28.0.0.aar\eaa97d8fa425d5d5a75cc9ff357ebf02\AndroidManifest.xml:22:5-23:19
+MERGED from [com.android.support:versionedparcelable:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\versionedparcelable-28.0.0.aar\eaa97d8fa425d5d5a75cc9ff357ebf02\AndroidManifest.xml:22:5-23:19
+	android:appComponentFactory
+		ADDED from [com.android.support:support-compat:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-compat-28.0.0.aar\52cb1430e91dd0f72e91fc7748bdc4fc\AndroidManifest.xml:22:18-91
+	android:supportsRtl
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:21:9-35
+	android:label
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:19:9-41
+	android:roundIcon
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:20:9-54
+	android:icon
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:18:9-43
+	android:allowBackup
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:17:9-35
+	android:theme
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:22:9-40
+activity#com.leaf.collegeidleapp.MyCollectionActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:23:9-67
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:23:19-55
+activity#com.leaf.collegeidleapp.AboutAppActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:24:9-54
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:24:19-51
+activity#com.leaf.collegeidleapp.CommodityTypeActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:25:9-59
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:25:19-56
+activity#com.leaf.collegeidleapp.ReviewCommodityActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:26:9-61
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:26:19-58
+activity#com.leaf.collegeidleapp.MyCommodityActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:27:9-57
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:27:19-54
+activity#com.leaf.collegeidleapp.ModifyInfoActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:28:9-56
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:28:19-53
+activity#com.leaf.collegeidleapp.MyInfoActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:29:9-52
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:29:19-49
+activity#com.leaf.collegeidleapp.ModifyPwdActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:30:9-55
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:30:19-52
+activity#com.leaf.collegeidleapp.RegisterActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:31:9-54
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:31:19-51
+activity#com.leaf.collegeidleapp.ChatDetailActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:32:9-56
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:32:19-53
+activity#com.leaf.collegeidleapp.MainContainerActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:34:9-35:58
+	android:windowSoftInputMode
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:35:13-56
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:34:19-56
+activity#com.leaf.collegeidleapp.SplashActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:38:9-45:20
+	android:exported
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:40:13-36
+	android:theme
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:39:13-48
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:38:19-49
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:41:13-44:29
+action#android.intent.action.MAIN
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:42:17-69
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:42:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:43:17-77
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:43:27-74
+activity#com.leaf.collegeidleapp.LoginActivity
+ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:47:9-49:20
+	android:exported
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:48:13-37
+	android:name
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml:47:19-48
+uses-sdk
+INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+MERGED from [com.android.support:design:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\design-28.0.0.aar\d1a7e23aeafd7c0cbab7056fa0ac4809\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:design:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\design-28.0.0.aar\d1a7e23aeafd7c0cbab7056fa0ac4809\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:appcompat-v7:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\appcompat-v7-28.0.0.aar\f181aa6a0db45172dd4c23aff53ccab3\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:appcompat-v7:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\appcompat-v7-28.0.0.aar\f181aa6a0db45172dd4c23aff53ccab3\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\constraint-layout-1.1.3.aar\b00ac967655536e085177de6b32194c6\AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\constraint-layout-1.1.3.aar\b00ac967655536e085177de6b32194c6\AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.support:recyclerview-v7:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\recyclerview-v7-28.0.0.aar\4d5ad222e8b4ad49223c86689e6ddc88\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:recyclerview-v7:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\recyclerview-v7-28.0.0.aar\4d5ad222e8b4ad49223c86689e6ddc88\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:cardview-v7:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\cardview-v7-28.0.0.aar\6d8eb633622cf921dda226cf451cdcaa\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:cardview-v7:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\cardview-v7-28.0.0.aar\6d8eb633622cf921dda226cf451cdcaa\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-v4:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-v4-28.0.0.aar\732c91864202d6027a44a71a2a7a8357\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-v4:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-v4-28.0.0.aar\732c91864202d6027a44a71a2a7a8357\AndroidManifest.xml:20:5-44
+MERGED from [de.hdodenhof:circleimageview:3.1.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\circleimageview-3.1.0.aar\1eceb59629aee0f14af00abdbe4a8796\AndroidManifest.xml:5:5-7:41
+MERGED from [de.hdodenhof:circleimageview:3.1.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\circleimageview-3.1.0.aar\1eceb59629aee0f14af00abdbe4a8796\AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.support:support-fragment:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-fragment-28.0.0.aar\cad93196877bee8b08d516bedd387684\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-fragment:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-fragment-28.0.0.aar\cad93196877bee8b08d516bedd387684\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:animated-vector-drawable:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\animated-vector-drawable-28.0.0.aar\3854b6db296baba5603a83c4f9380bd8\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:animated-vector-drawable:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\animated-vector-drawable-28.0.0.aar\3854b6db296baba5603a83c4f9380bd8\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-ui:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-core-ui-28.0.0.aar\89a4182a6e7e62fbccc4a4c98fdadf08\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-ui:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-core-ui-28.0.0.aar\89a4182a6e7e62fbccc4a4c98fdadf08\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-utils:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-core-utils-28.0.0.aar\0dd09bcc7930eaca4551efd9f35807c5\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-utils:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-core-utils-28.0.0.aar\0dd09bcc7930eaca4551efd9f35807c5\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-vector-drawable:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-vector-drawable-28.0.0.aar\1125752d842cd305b4e14362f90298fa\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-vector-drawable:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-vector-drawable-28.0.0.aar\1125752d842cd305b4e14362f90298fa\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:transition:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\transition-28.0.0.aar\004b5a5aa2a780f09a90583dca7661b2\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:transition:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\transition-28.0.0.aar\004b5a5aa2a780f09a90583dca7661b2\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-media-compat:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-media-compat-28.0.0.aar\e812e727e4bc3bfe81103e46a8240150\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-media-compat:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-media-compat-28.0.0.aar\e812e727e4bc3bfe81103e46a8240150\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:loader:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\loader-28.0.0.aar\8a80342ce7ee27304718227464b1d012\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:loader:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\loader-28.0.0.aar\8a80342ce7ee27304718227464b1d012\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:viewpager:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\viewpager-28.0.0.aar\ed79397f4734e3a15072044a0ce8604e\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:viewpager:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\viewpager-28.0.0.aar\ed79397f4734e3a15072044a0ce8604e\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:coordinatorlayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\coordinatorlayout-28.0.0.aar\ac012ce66888a6def12d60368b0994c5\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:coordinatorlayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\coordinatorlayout-28.0.0.aar\ac012ce66888a6def12d60368b0994c5\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:drawerlayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\drawerlayout-28.0.0.aar\c3f2c51fabdca98376fa93b250a7a04f\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:drawerlayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\drawerlayout-28.0.0.aar\c3f2c51fabdca98376fa93b250a7a04f\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:slidingpanelayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\slidingpanelayout-28.0.0.aar\c55e18c39a1bc8122040f8e2ce12e6de\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:slidingpanelayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\slidingpanelayout-28.0.0.aar\c55e18c39a1bc8122040f8e2ce12e6de\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:customview:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\customview-28.0.0.aar\a9f8bb3d33ab780aad3f18cbafbbbec1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:customview:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\customview-28.0.0.aar\a9f8bb3d33ab780aad3f18cbafbbbec1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:swiperefreshlayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\swiperefreshlayout-28.0.0.aar\e70d7c174866a7a3e90cdcfb09f8bdb5\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:swiperefreshlayout:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\swiperefreshlayout-28.0.0.aar\e70d7c174866a7a3e90cdcfb09f8bdb5\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:asynclayoutinflater:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\asynclayoutinflater-28.0.0.aar\e2dbe82d3bf8c9512d0b385d66836ad8\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:asynclayoutinflater:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\asynclayoutinflater-28.0.0.aar\e2dbe82d3bf8c9512d0b385d66836ad8\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-compat:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-compat-28.0.0.aar\52cb1430e91dd0f72e91fc7748bdc4fc\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-compat:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\support-compat-28.0.0.aar\52cb1430e91dd0f72e91fc7748bdc4fc\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:versionedparcelable:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\versionedparcelable-28.0.0.aar\eaa97d8fa425d5d5a75cc9ff357ebf02\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:versionedparcelable:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\versionedparcelable-28.0.0.aar\eaa97d8fa425d5d5a75cc9ff357ebf02\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:cursoradapter:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\cursoradapter-28.0.0.aar\c19354063d350fa6a7ea6b3f9d64b1ba\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:cursoradapter:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\cursoradapter-28.0.0.aar\c19354063d350fa6a7ea6b3f9d64b1ba\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:runtime:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\runtime-1.1.1.aar\dd48a7773cece149dc0808e95ccf4f0f\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:runtime:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\runtime-1.1.1.aar\dd48a7773cece149dc0808e95ccf4f0f\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:documentfile:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\documentfile-28.0.0.aar\ecb557618b8e80c7fbe339f98def6f17\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:documentfile:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\documentfile-28.0.0.aar\ecb557618b8e80c7fbe339f98def6f17\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:localbroadcastmanager:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\localbroadcastmanager-28.0.0.aar\4e4f12bcfb6c37b0a3db156fc1700101\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:localbroadcastmanager:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\localbroadcastmanager-28.0.0.aar\4e4f12bcfb6c37b0a3db156fc1700101\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:print:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\print-28.0.0.aar\e98e9e8c405dfcf6f46288fb1727d376\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:print:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\print-28.0.0.aar\e98e9e8c405dfcf6f46288fb1727d376\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:viewmodel:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\viewmodel-1.1.1.aar\c39abdd7321ea1346349f7d2af2053b1\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:viewmodel:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\viewmodel-1.1.1.aar\c39abdd7321ea1346349f7d2af2053b1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:interpolator:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\interpolator-28.0.0.aar\efbd8167a5dc98245a2f58edaa065007\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:interpolator:28.0.0] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\interpolator-28.0.0.aar\efbd8167a5dc98245a2f58edaa065007\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\livedata-1.1.1.aar\54220ad8e795aec3d9bf35c7998836d2\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\livedata-1.1.1.aar\54220ad8e795aec3d9bf35c7998836d2\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata-core:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\livedata-core-1.1.1.aar\380eb45cd295db6da1abb28263aed271\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata-core:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\livedata-core-1.1.1.aar\380eb45cd295db6da1abb28263aed271\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.core:runtime:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\runtime-1.1.1.aar\07ad91e660325afb989f6569aab26a4c\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.core:runtime:1.1.1] C:\Users\Lixing\.gradle\caches\transforms-1\files-1.1\runtime-1.1.1.aar\07ad91e660325afb989f6569aab26a4c\AndroidManifest.xml:20:5-44
+INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+		ADDED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Apps\Android\AndroidProject\CollegeIdleApp-main\app\src\main\AndroidManifest.xml
